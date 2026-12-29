@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiencia Escolar — Juan Pablo · Mecatrónica</title>
+  <meta name="description" content="Línea de tiempo formativa, talleres, clubes y mapa curricular de Juan Pablo en Ingeniería Mecatrónica.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,600;0,700;1,600&family=Fragment+Mono&family=Proza+Libre:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Franja superior de 5 colores retro -->
+  <div class="accent-stripe" aria-hidden="true">
+    <div class="accent-stripe__mustard"></div>
+    <div class="accent-stripe__amber"></div>
+    <div class="accent-stripe__terra"></div>
+    <div class="accent-stripe__crimson"></div>
+    <div class="accent-stripe__espresso"></div>
+  </div>
+
+  <!-- Encabezado principal -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__monogram">JP</span>
+        <span class="brand__text">
+          <span class="brand__name">Juan Pablo</span>
+          <span class="brand__subtitle">Mecatrónica · Archivo Personal</span>
+        </span>
+      </a>
+
+      <nav aria-label="Navegación principal" class="desktop-nav">
+        <a href="index.html#presentacion" class="nav-link">Presentación</a>
+        <a href="index.html#proyectos" class="nav-link">Proyectos</a>
+        <a href="#trayectoria" class="nav-link" aria-current="page">Experiencia escolar</a>
+        <a href="#contacto" class="btn btn-primary btn-primary--compact">Contactar</a>
+      </nav>
+
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        class="btn-icon mobile-menu-btn"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" aria-label="Menú móvil" class="mobile-nav" hidden>
+      <a href="index.html#presentacion" class="mobile-nav__link">Presentación</a>
+      <a href="index.html#proyectos" class="mobile-nav__link">Proyectos</a>
+      <a href="#trayectoria" class="mobile-nav__link" aria-current="page">Experiencia escolar</a>
+      <a href="#contacto" class="mobile-nav__link mobile-nav__link--cta">Contactar</a>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <!-- Encabezado de expediente académico -->
+    <section class="section section--surface">
+      <div class="container exp-hero-grid">
+        <div class="exp-hero-copy">
+          <div class="exp-hero-eyebrow">
+            <span class="badge-mustard">Expediente académico</span>
+            <span class="label-sm tabular-nums" style="color: var(--on-surface-variant);">PERIODO 2020 — 2026</span>
+          </div>
+
+          <h1 class="display-title">
+            Experiencia escolar y línea de tiempo formativa.
+          </h1>
+
+          <p class="body-lg">
+            Registro cronológico de mi formación en Ingeniería Mecatrónica, prácticas de laboratorio, seminarios técnicos y participación en clubes estudiantiles.
+          </p>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-card__label">Nivel actual</span>
+            <span class="kpi-card__value tabular-nums">6.º Semestre</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-card__label">Promedio</span>
+            <span class="kpi-card__value tabular-nums">9.2 / 10</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Línea de tiempo interactiva -->
+    <section id="trayectoria" class="section section--container">
+      <div class="container projects-stack">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Cronología</span>
+            <h2 class="headline-lg">Hitos escolares y talleres</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filtrar hitos académicos">
+            <button type="button" class="filter-chip timeline-filter" data-filter="todos" aria-pressed="true">Todos</button>
+            <button type="button" class="filter-chip timeline-filter" data-filter="educacion" aria-pressed="false">Educación</button>
+            <button type="button" class="filter-chip timeline-filter" data-filter="laboratorio" aria-pressed="false">Laboratorios</button>
+            <button type="button" class="filter-chip timeline-filter" data-filter="club" aria-pressed="false">Clubes</button>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item" data-kind="educacion">
+            <span class="timeline-item__dot timeline-item__dot--mustard" aria-hidden="true"></span>
+            <div class="timeline-item__meta">
+              <span class="timeline-item__date tabular-nums">2023 — Presente · Educación superior</span>
+              <span class="badge-status">En curso</span>
+            </div>
+            <h3 class="title-lg">Ingeniería Mecatrónica</h3>
+            <p class="body-md" style="max-width: 65ch;">
+              Formación universitaria enfocada en el diseño integrado de sistemas mecánicos, electrónica de potencia, control automático y programación de microcontroladores.
+            </p>
+            <div class="timeline-item__tags">
+              <span class="chip-tag">Dinámica de mecanismos</span>
+              <span class="chip-tag">Control PID</span>
+              <span class="chip-tag">Sistemas embebidos</span>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-kind="laboratorio">
+            <span class="timeline-item__dot timeline-item__dot--primary" aria-hidden="true"></span>
+            <div class="timeline-item__meta">
+              <span class="timeline-item__date tabular-nums">Agosto 2025 · Seminario técnico</span>
+              <span class="timeline-item__note timeline-item__note--crimson">Certificado</span>
+            </div>
+            <h3 class="title-lg">Diseño de PCB Multicapa y Electrónica Embebida</h3>
+            <p class="body-md" style="max-width: 65ch;">
+              Taller intensivo sobre captura esquemática, ruteo de pistas de potencia y señal en KiCad, y validación de tarjetas con analizador lógico.
+            </p>
+          </article>
+
+          <article class="timeline-item" data-kind="club">
+            <span class="timeline-item__dot timeline-item__dot--amber" aria-hidden="true"></span>
+            <div class="timeline-item__meta">
+              <span class="timeline-item__date tabular-nums">2024 — 2025 · Actividad extracurricular</span>
+              <span class="timeline-item__note">2.º lugar interno</span>
+            </div>
+            <h3 class="title-lg">Club de Robótica Estudiantil</h3>
+            <p class="body-md" style="max-width: 65ch;">
+              Responsable de chasis CAD y calibración de arreglos de sensores infrarrojos para el equipo de seguidores de línea en torneo interuniversitario.
+            </p>
+          </article>
+
+          <article class="timeline-item" data-kind="laboratorio">
+            <span class="timeline-item__dot timeline-item__dot--primary" aria-hidden="true"></span>
+            <div class="timeline-item__meta">
+              <span class="timeline-item__date tabular-nums">2024 · Taller práctico</span>
+              <span class="timeline-item__note tabular-nums">40 horas</span>
+            </div>
+            <h3 class="title-lg">Laboratorio de Manufactura y Prototipado</h3>
+            <p class="body-md" style="max-width: 65ch;">
+              Prácticas de metrología, tolerancias de ensamble, impresión 3D FDM en PLA/PETG, soldadura SMD y pruebas funcionales con osciloscopio.
+            </p>
+          </article>
+
+          <article class="timeline-item" data-kind="educacion">
+            <span class="timeline-item__dot timeline-item__dot--crimson" aria-hidden="true"></span>
+            <div class="timeline-item__meta">
+              <span class="timeline-item__date tabular-nums">2020 — 2023 · Educación media superior</span>
+              <span class="timeline-item__note">Mención honorífica</span>
+            </div>
+            <h3 class="title-lg">Bachillerato Tecnológico en Electrónica</h3>
+            <p class="body-md" style="max-width: 65ch;">
+              Fundamentos de circuitos eléctricos, compuertas lógicas, dibujo técnico asistido y primer acercamiento a programación en C.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mapa curricular -->
+    <section class="section section--surface">
+      <div class="container projects-stack">
+        <div class="section-header__copy">
+          <span class="eyebrow">Mapa curricular</span>
+          <h2 class="headline-lg">Áreas de formación cursadas</h2>
+        </div>
+
+        <div class="curriculum-grid">
+          <article class="curriculum-card">
+            <div class="curriculum-card__head">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 3l-4 4"></path>
+                <path d="M14 4l6 6"></path>
+                <path d="M6 20h12"></path>
+                <path d="M9 20v-4l6-6"></path>
+                <circle cx="9" cy="12" r="2"></circle>
+                <path d="M11 10l4-4"></path>
+              </svg>
+              <h3 class="title-lg">Mecánica y CAD</h3>
+            </div>
+            <p class="body-md">
+              Modelado paramétrico de piezas, análisis de esfuerzos y selección de actuadores.
+            </p>
+            <div class="curriculum-card__tags">
+              <span class="chip-tag chip-tag--warm">SolidWorks</span>
+              <span class="chip-tag chip-tag--warm">Estática y Dinámica</span>
+            </div>
+          </article>
+
+          <article class="curriculum-card">
+            <div class="curriculum-card__head">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+              <h3 class="title-lg">Electrónica y PCB</h3>
+            </div>
+            <p class="body-md">
+              Diseño de etapas de potencia, acondicionamiento de sensores y placas impresas.
+            </p>
+            <div class="curriculum-card__tags">
+              <span class="chip-tag chip-tag--warm">KiCad</span>
+              <span class="chip-tag chip-tag--warm">Instrumentación</span>
+            </div>
+          </article>
+
+          <article class="curriculum-card">
+            <div class="curriculum-card__head">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="6" width="12" height="12" rx="1"></rect>
+                <rect x="9" y="9" width="6" height="6"></rect>
+                <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"></path>
+              </svg>
+              <h3 class="title-lg">Control y Código</h3>
+            </div>
+            <p class="body-md">
+              Modelado matemático de lazos cerrados y programación en tiempo real.
+            </p>
+            <div class="curriculum-card__tags">
+              <span class="chip-tag chip-tag--warm">C / C++</span>
+              <span class="chip-tag chip-tag--warm">ESP32 &amp; Arduino</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto directo -->
+    <section id="contacto" class="contact-section">
+      <div class="container contact-inner">
+        <div class="contact-copy">
+          <span class="contact-eyebrow">Contacto directo</span>
+          <h2 class="headline-lg contact-title">
+            ¿Conversamos sobre un proyecto o colaboración escolar?
+          </h2>
+          <p class="body-md contact-desc">
+            Abierto a intercambios académicos, proyectos de taller y oportunidades para seguir aprendiendo en mecatrónica.
+          </p>
+        </div>
+
+        <div class="contact-cta">
+          <a href="mailto:juanpablo.mecatronica@correo.edu" class="btn btn-tertiary">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="M22 6l-10 7L2 6"></path>
+            </svg>
+            <span>Escribir correo</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span class="footer-left tabular-nums">JUAN PABLO · INGENIERÍA MECATRÓNICA · 2026</span>
+      <span class="footer-right">PORTAFOLIO PERSONAL &amp; EXPEDIENTE ESCOLAR</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
